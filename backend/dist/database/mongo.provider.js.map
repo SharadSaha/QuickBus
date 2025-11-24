@@ -1,0 +1,1 @@
+{"version":3,"file":"mongo.provider.js","sourceRoot":"","sources":["../../src/database/mongo.provider.ts"],"names":[],"mappings":";;;AAAA,+CAAkD;AAErC,QAAA,gBAAgB,GAAG,yBAAc,CAAC,OAAO,CACpD,OAAO,CAAC,GAAG,CAAC,SAAS,IAAI,2CAA2C,EACpE;IACE,SAAS,EAAE,IAAI;CAChB,CACF,CAAC"}
